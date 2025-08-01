@@ -1,0 +1,23 @@
+<!-- templates/email_table.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách email đã upload</title>
+</head>
+<body>
+    <h1>📧 Danh sách email đã upload</h1>
+    <table border="1">
+        <tr>
+            <th>Email</th>
+        </tr>
+        {% for email in emails %}
+        <tr>
+            <td>{{ email }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/start">🔁 Bắt đầu tự động xử lý</a>
+</body>
+</html>
